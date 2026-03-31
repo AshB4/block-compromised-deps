@@ -1,0 +1,11 @@
+{
+  "name": "example-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preinstall": "node scripts/security/block-compromised-deps.mjs"
+  },
+  "overrides": {
+    "axios": "1.14.0"
+  }
+}
